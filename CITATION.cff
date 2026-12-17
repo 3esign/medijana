@@ -36,6 +36,9 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.23580527"
     description: "Verzija v0.1-p1"
+  - type: doi
+    value: "10.5281/zenodo.25335126"
+    description: "Verzija v0.1.1-p1"
 repository-code: "https://github.com/3esign/medijana"
 version: 0.1.1-p1
 date-released: 2026-12-17

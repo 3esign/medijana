@@ -4,17 +4,15 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23580526.svg)](https://doi.org/10.5281/zenodo.23580526)
 
-Pilot projekta u okviru saradnje sa Arheološkim institutom. Početna faza objedinjuje objavljene izvore, radnu 3D maketu i pitanja za zajedničku stručnu proveru.
+Samostalni otvoreni istraživački projekat (faza P1): konsolidacija objavljenih izvora, radna 3D maketa i istraživačka pitanja za stručnu proveru.
 
-**Autori:**  
-**doc. dr Semir Poturak** · **doc. dr Bojan Končarević** — Univerzitet „Union – Nikola Tesla“, Fakultet za graditeljski menadžment, Beograd  
-**dr Bojan Popović**, naučni saradnik — Arheološki institut, Beograd
+**Autor:**  
+**doc. dr Semir Poturak** ([ORCID 0009-0004-1537-2074](https://orcid.org/0009-0004-1537-2074)) — Univerzitet „Union – Nikola Tesla“, Fakultet za graditeljski menadžment, Beograd
 
-Project pilot within the collaboration with the Institute of Archaeology.
+Independent open research project (phase P1): consolidation of published sources, a working 3D model and research questions for peer review.
 
-**Authors:**  
-**Assist. Prof. Semir Poturak, PhD** · **Assist. Prof. Bojan Končarević, PhD** — Union – Nikola Tesla University, Faculty of Construction Management, Belgrade  
-**Bojan Popović, PhD**, Research Associate — Institute of Archaeology, Belgrade
+**Author:**  
+**Assist. Prof. Semir Poturak, PhD** ([ORCID 0009-0004-1537-2074](https://orcid.org/0009-0004-1537-2074)) — Union – Nikola Tesla University, Faculty of Construction Management, Belgrade
 
 ---
 
@@ -41,13 +39,13 @@ Metodološki okvir: **Londonska povelja (2009)** i **Principi iz Sevilje (2011)*
 - [`data/RECNIK.jsonl`](data/RECNIK.jsonl) — 20 definisanih stručnih pojmova sa izvorima
 - [`data/NIVOI.jsonl`](data/NIVOI.jsonl) — registar 7 nivoa analize (N0–N6): discipline, metode, materijal Medijane, HBIM sloj
 - [`data/HIPOTEZE.jsonl`](data/HIPOTEZE.jsonl) — 10 hipoteza M-H01–M-H10: tvrdnja, test, potvrda, opovrgnuće, status
-- [`data/KONTRADIKCIJE.jsonl`](data/KONTRADIKCIJE.jsonl) — 5 registara kontradikcija KR-01–KR-05 (KR-01 razrešen kroz arhitektonski nalaz cella vinaria)
+- [`data/KONTRADIKCIJE.jsonl`](data/KONTRADIKCIJE.jsonl) — 6 registara kontradikcija KR-01–KR-06 (KR-01 razrešen kroz arhitektonski nalaz cella vinaria; KR-06 beleži neslaganje dužine horreuma 91 m vs. 92 m)
 - [`data/PITANJA.jsonl`](data/PITANJA.jsonl) — 14 istraživačkih pitanja M-Q01–M-Q14
 - [`data/GEOMETRIJA.jsonl`](data/GEOMETRIJA.jsonl) — 14 prostornih elemenata G-*: oblik, mere, visine (sačuvano/rekonstruisano), poreklo svake mere, izvori i vezane hipoteze (artikulisan prostorni pilot horreuma sa trobrodnom kolonadom, bazenima i tremom; sporni oktogon isključen na osnovu MED-11)
-- [`data/IZVORI.jsonl`](data/IZVORI.jsonl) — 13 anotiranih izvora MED-01–MED-13: uključujući primarni antički narativni izvor (Amijan Marcelin, 364. n.e., MED-13), istraživački talasi 0–4
-- [`data/VEZE_IZVORA.jsonl`](data/VEZE_IZVORA.jsonl) — 6 eksplicitnih veza A-MEDIJANA-* ↔ MED-* sa statusima (`potvrdjena_veza`, `blokirano`, `kandidat`)
+- [`data/IZVORI.jsonl`](data/IZVORI.jsonl) — 14 anotiranih izvora MED-01–MED-14: 4 direktno proverena javna izvora (`MED-11–MED-14`, uklj. Amijana Marcelina i otvoreni PDF monografije Vasić et al. 2016), 1 nepotvrđena referenca (`MED-05`) i 9 sekundarnih bibliografskih zapisa koji čekaju uvid u original (`MED-01–MED-04`, `MED-06–MED-10`)
+- [`data/VEZE_IZVORA.jsonl`](data/VEZE_IZVORA.jsonl) — 7 eksplicitnih veza A-MEDIJANA-* ↔ MED-* sa statusima (`potvrdjena_veza`, `blokirano`, `kandidat`)
 - [`data/LOKACIJE.jsonl`](data/LOKACIJE.jsonl) — 13 povezanih lokacija L-*: Via Diagonalis, tetrarhijski komparativi, nekropole — sa izgovorenom preciznošću svake koordinate
-- [`data/HRONOLOGIJA.jsonl`](data/HRONOLOGIJA.jsonl) — 13 događaja HR-*: od Konstantinovog rođenja do tekućih iskopavanja (potvrđen carski boravak 364. n.e. po izvoru MED-13)
+- [`data/HRONOLOGIJA.jsonl`](data/HRONOLOGIJA.jsonl) — 15 događaja HR-01–HR-15: od Konstantinovog rođenja do tekućih iskopavanja (potvrđen carski boravak 364. n.e. po `MED-13` i tri horizonta H1–H3 po `MED-14`)
 
 **Sajt — jedan izvor istine, osam stranica** (sve čitaju `data/*.jsonl` uživo):
 
@@ -73,21 +71,23 @@ Projekat je citabilan preko [`CITATION.cff`](CITATION.cff); nova hipoteza i novi
 Granice su deo metoda i izgovaraju se tačno:
 
 - **Nema novih terenskih podataka.** Sve je sinteza objavljene literature i javnih izveštaja; nijedan nalaz nije naš.
-- **Početna faza saradnje.** Obim naredne faze, pristup dokumentaciji i prava prikaza dogovaraju se sa saradnicima.
+- **Samostalni rani model (faza P1) bez formalnog institucionalnog partnerstva.** Eventualni prelazak u fazu P2, pristup terenskoj dokumentaciji i prava prikaza zahtevaju izričit dogovor sa nadležnim ustanovama.
 - **HBIM još ne postoji; 3D maketa nije rekonstrukcija.** Radna maketa (`blizanac.html`) je prostorni registar znanja sa šematskim rasporedom — bez georeferenciranja, bez arhitektonskog detalja. HBIM pilot (stibadijum sa mozaikom Meduze) ostaje faza P2.
 - **Mapa nije geodetski snimak.** Overlay lokaliteta je isti šematski raspored položen preko satelitskog snimka (sidro vizuelno poravnato sa zaštitnom konstrukcijom); koordinate šire mape su očitane sa javnih karata, a za Šarkamen i Caričin grad čekaju referencu.
 - **Katalog literature je nepotpun** — najveća praznina su izvori na srpskom, nemačkom i francuskom (pitanje M-Q13).
 - Sve hipoteze M-H01–M-H10 nose status **NEPROVERENO**.
 
-## Saradnja i naredna faza
+## Naredna faza i otvorenost za saradnju
 
-Pilot objedinjuje literaturu, šematski model i istraživačka pitanja. U okviru
-saradnje sa Arheološkim institutom slede dogovor o prvom objektu, pribavljanje
-planova i stručna provera. HBIM, praćenje konzervatorskog stanja i povezivanje
-sa institucionalnim bazama predstavljaju mogućnosti daljeg razvoja.
+Faza P1 objedinjuje javnu literaturu, šematski model i otvorena istraživačka
+pitanja. Repozitorijum je otvoren za stručnu recenziju, ispravke i eventualnu
+buduću saradnju sa nadležnim arheološkim ustanovama (izbor prvog objekta,
+pribavljanje geodetskih planova i stručna provera). HBIM, praćenje
+konzervatorskog stanja i povezivanje sa institucionalnim bazama predstavljaju
+mogućnosti daljeg razvoja.
 
-Korišćenje i objavljivanje terenske građe dogovaraju se sa nadležnim ustanovama
-i istraživačima.
+Korišćenje i objavljivanje terenske građe uvek ostaju u nadležnosti ustanova
+i izvornih istraživača.
 
 ## Faze
 
@@ -104,7 +104,7 @@ i istraživačima.
 - **Istraživački sadržaj** (`docs/`, `data/*.jsonl`, `modeli/`, renderi): [CC BY 4.0](LICENSE-CONTENT).
 - Autorska prava izvornih istraživača i vlasništvo ustanova nad nalazima ovim licencama **nisu** zahvaćeni — granice su izgovorene u [LICENSE-CONTENT](LICENSE-CONTENT).
 - Citiranje: [`CITATION.cff`](CITATION.cff); Zenodo metapodaci: [`.zenodo.json`](.zenodo.json).
-- DOI: [10.5281/zenodo.23580526](https://doi.org/10.5281/zenodo.23580526) (concept — uvek poslednja verzija) · [10.5281/zenodo.23580527](https://doi.org/10.5281/zenodo.23580527) (v0.1-p1) · [10.5281/zenodo.25335126](https://doi.org/10.5281/zenodo.25335126) (v0.1.1-p1).
+- DOI: [10.5281/zenodo.23580526](https://doi.org/10.5281/zenodo.23580526) (concept — uvek poslednja verzija) · [10.5281/zenodo.23580527](https://doi.org/10.5281/zenodo.23580527) (v0.1-p1).
 
 ## Provera pre objave
 
@@ -119,7 +119,7 @@ Kontrolna lista objave: [`docs/08_LAUNCH.md`](docs/08_LAUNCH.md).
 
 ---
 
-**Kontakt:** Semir Poturak · scumutator@gmail.com
+**Kontakt:** doc. dr Semir Poturak · [ORCID 0009-0004-1537-2074](https://orcid.org/0009-0004-1537-2074) · scumutator@gmail.com
 
 
 

@@ -28,7 +28,7 @@ const TALASI={
           <p><b>Podupire</b>${esc(i.supports)}</p>
           <p><b>Granice</b>${esc(i.limits)}</p>
           <p><b>Obim čitanja</b>${esc(i.read_scope)}</p>
-          <span class="znak ${i.verification?'d1':'d3'}">${esc(i.verification?.status || 'preneto — nije provereno')}</span>
+          <span class="znak ${!i.verification?'d3':i.verification.status==='nepotvrdjena_referenca'?'dx':['proveren_original_pdf','potvrdjen_primarni_anticki_izvor'].includes(i.verification.status)?'d1':['delimicno_proveren_original','proveren_tercijarni_uvid'].includes(i.verification.status)?'d2':'d3'}">${esc(i.verification?.status || 'preneto — nije provereno')}</span>
           ${i.verification?`<p class="meta" style="margin-top:9px">${esc(i.verification.note)} · ${esc(i.verification.checked_at)}</p>`:''}
           ${i.url && /^https:\/\//.test(i.url)?`<p style="margin-top:10px"><a class="veza" href="${esc(i.url)}" target="_blank" rel="noopener noreferrer">Original / DOI →</a></p>`:''}
         </article>`).join('')}</div></div></section>`;

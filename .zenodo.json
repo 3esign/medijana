@@ -1,19 +1,12 @@
 {
   "title": "Medijana (Naissus) — digitalni arheološki blizanac: forenzička konsolidacija znanja",
   "upload_type": "dataset",
-  "description": "<p>Konsolidacija 90 godina objavljenih istraživanja kasnoantičkog carskog kompleksa Medijana kod Niša (Vasić 1936 — kampanje 2026) u proverljivu bazu znanja i 3D radnu maketu: 10 strojnih registara (JSONL), nivoi analize N0–N6, hipoteze M-H01–M-H10, registar kontradikcija KR-01–KR-06, anotirana bibliografija, GLB maketa generisana iz registra geometrije.</p><p>Metodološki okvir: London Charter (2009) i Seville Principles (2011) — svaki prikazani element nosi izgovoreno poreklo mere i nivo pouzdanosti (A činjenica / B analogija / C hipoteza). Rekonstruisana geometrija je radni model, ne georeferencirani merni dokument; šematski položaj i pretpostavljena visina nisu mera.</p><p>Nalazi i terenska dokumentacija ostaju u vlasništvu nadležnih ustanova; repozitorijum donosi konsolidaciju objavljene literature sa pozivanjem na izvor.</p>",
+  "description": "<p>Samostalna forenzička konsolidacija 90 godina objavljenih istraživanja kasnoantičkog carskog kompleksa Medijana kod Niša (Vasić 1936 — kampanje 2026) u proverljivu bazu znanja i 3D radnu maketu: 10 strojnih registara (JSONL, 120 zapisa), nivoi analize N0–N6, hipoteze M-H01–M-H10, registar kontradikcija KR-01–KR-06, istraživačka pitanja M-Q01–M-Q14, hronologija HR-01–HR-15, anotirana bibliografija (MED-01–MED-14) i GLB maketa generisana iz registra geometrije.</p><p><strong>English summary:</strong> Independent forensic consolidation of 90 years of published archaeological and architectural research on the late antique imperial villa complex of Mediana near Niš (Naissus, Serbia; 1936–2026) into a verifiable knowledge base and working 3D model: 10 machine-readable JSONL registries (120 records), analysis levels N0–N6, testable hypotheses M-H01–M-H10, contradiction registry KR-01–KR-06, open research questions M-Q01–M-Q14, chronology HR-01–HR-15, annotated bibliography MED-01–MED-14, and a registry-generated GLB model with live Three.js/2D web portal.</p><p>Nalazi i terenska dokumentacija ostaju u vlasništvu nadležnih ustanova; repozitorijum donosi konsolidaciju javno objavljene literature sa izgovorenim poreklom i granicama provere svakog zapisa.</p>",
   "creators": [
     {
       "name": "Poturak, Semir",
-      "affiliation": "Union – Nikola Tesla University, Faculty of Construction Management, Belgrade"
-    },
-    {
-      "name": "Končarević, Bojan",
-      "affiliation": "Union – Nikola Tesla University, Faculty of Construction Management, Belgrade"
-    },
-    {
-      "name": "Popović, Bojan",
-      "affiliation": "Institute of Archaeology, Belgrade"
+      "affiliation": "Union – Nikola Tesla University, Faculty of Construction Management, Belgrade",
+      "orcid": "0009-0004-1537-2074"
     }
   ],
   "keywords": [
@@ -34,7 +27,9 @@
   "license": "cc-by-4.0",
   "access_right": "open",
   "language": "srp",
-  "version": "0.1.1-p1",
+  "version": "0.2-p1",
+  "method": "Metodološki okvir: London Charter (2009) i Seville Principles (2011). Svaki prostorni element u data/GEOMETRIJA.jsonl nosi izgovoreno poreklo mere (objavljena dimenzija / izvedeno iz površine / šematski), odvojenu proveru položaja i visine i trostepenu skalu pouzdanosti (A činjenica / B analogija / C hipoteza). Sporni element G-OKTOGON isključen je iz prikaza i GLB izvoza na osnovu MED-11. U izdanju v0.2-p1 izvršena je revizija data/IZVORI.jsonl tako da su jasno razdvojeni direktno provereni javni izvori (MED-11–MED-14) od sekundarnih bibliografskih zapisa koji čekaju uvid u original (MED-01–MED-04, MED-06–MED-10) i nepotvrđene reference (MED-05).",
+  "notes": "Sadržaj 10 JSONL registara (120 zapisa): GEOMETRIJA (14; 13 prikazano, G-OKTOGON isključen), IZVORI (14: MED-01–MED-14), HIPOTEZE (10: M-H01–M-H10), KONTRADIKCIJE (6: KR-01–KR-06), PITANJA (14: M-Q01–M-Q14), HRONOLOGIJA (15: HR-01–HR-15), LOKACIJE (13), NIVOI (7: N0–N6), RECNIK (20), VEZE_IZVORA (7). Dvojna licenca u repozitorijumu: istraživački sadržaj (docs/, data/, modeli/) pod CC BY 4.0, softverski kôd (tools/, assets/, HTML) pod MIT. Ograničenja: nema novih terenskih podataka ni institucionalne građe; rekonstruisana geometrija i 2D overlay su radni šematski model, ne georeferencirani merni dokument.",
   "related_identifiers": [
     {
       "identifier": "https://github.com/3esign/medijana",
@@ -42,9 +37,33 @@
       "scheme": "url"
     },
     {
+      "identifier": "https://3esign.github.io/medijana/",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
       "identifier": "10.5281/zenodo.23580526",
       "relation": "isVersionOf",
       "scheme": "doi"
+    },
+    {
+      "identifier": "10.2298/STA1969247G",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://rai.ai.ac.rs/handle/123456789/1539",
+      "relation": "cites",
+      "scheme": "url"
     }
+  ],
+  "references": [
+    "Ammianus Marcellinus (ca. 390 CE). Res Gestae, Liber XXVI, 5, 1.",
+    "Vasić, M. M. (1936). Iskopavanja na Medijani kod Niša. Glasnik Istoriskog društva u Novom Sadu, IX, 145–168.",
+    "Petrović, P. (1994). Medijana – rezidencija rimskih careva. Beograd–Niš: SANU / Arheološki institut Beograd / Narodni muzej Niš.",
+    "Vasić, M., Milošević, G., Gavrilović Vitas, N., & Crnoglavac, V. (2016). Constantine's Villa at Mediana. Niš: Narodni muzej Niš. https://rai.ai.ac.rs/handle/123456789/1539",
+    "Gavrilović Vitas, N. M., & Milošević Jevtić, G. D. (2019). Building with Octagon from the locality of \"Gradsko polje\" in Niš (Naissus). New Archaeological Excavations. Starinar, LXIX, 247–272. https://doi.org/10.2298/STA1969247G",
+    "Denard, H. (Ed.). (2009). The London Charter for the Computer-Based Visualisation of Cultural Heritage (Version 2.1).",
+    "International Forum of Virtual Archaeology (2011). The Seville Principles: International Principles of Virtual Archaeology."
   ]
 }

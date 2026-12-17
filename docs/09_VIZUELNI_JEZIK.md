@@ -12,10 +12,12 @@ Prikaz pomaže čitanju modela i njegovih podataka. Boje i oznake razlikuju
 poreklo mera; ne potvrđuju tačnost geometrije. Tekst sajta kratko objašnjava
 sadržaj i sledeći korak, bez slogana i obrazlaganja sopstvene estetike.
 
-Pilot je početna faza projekta u okviru saradnje sa Arheološkim institutom.
-Potpis, ovim redom: doc. dr Semir Poturak i doc. dr Bojan Končarević, Univerzitet „Union – Nikola Tesla“, Fakultet za graditeljski menadžment, Beograd;
-zatim dr Bojan Popović, naučni saradnik, Arheološki institut, Beograd (Semirova
-instrukcija, 17.12.2026; isti potpis kao na Romulijani). Obim naredne faze i pristup dokumentaciji ostaju za zajednički dogovor.
+Faza P1 je samostalni otvoreni istraživački projekat zasnovan na objavljenoj
+literaturi. Potpis autora: doc. dr Semir Poturak (ORCID 0009-0004-1537-2074),
+Univerzitet „Union – Nikola Tesla“, Fakultet za graditeljski menadžment, Beograd
+(usklađeno 17.12.2026. za izdanje `v0.2-p1`). Obim eventualne naredne faze i
+pristup terenskoj dokumentaciji ostaju predmet budućeg dogovora sa nadležnim
+ustanovama.
 
 ## 2. Konvencija crteža — četiri znaka
 

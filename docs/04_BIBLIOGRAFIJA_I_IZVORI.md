@@ -6,7 +6,7 @@
 
 ---
 
-> **Radna bibliografija:** raniji navodi o pročitanosti i sadržaju nisu potvrđeni ovom proverom. Korekcija MED-05 i novi MED-11 nalaze se na kraju dokumenta.
+> **Revizija bibliografije (17.12.2026):** direktno provereni javni izvori u repozitorijumu su `MED-11` (delimično, str. 247–250), `MED-12` (tercijarni uvid), `MED-13` (antički tekst) i `MED-14` (otvoreni PDF monografije). `MED-05` ostaje nepotvrđen, a za `MED-01–MED-04` i `MED-06–MED-10` uklonjene su ranije neproverene tvrdnje o čitanju originala dok se primerci ne provere neposredno.
 
 ## 1. Hronološki pregled istraživanja (90 godina: 1936–2026)
 
@@ -29,7 +29,7 @@ Svaki izvor u registru Svemira nosi jasnu demarkaciju: bibliografski podatak, š
 - **Publikacija:** Glasnik Istoriskog društva u Novom Sadu, knj. IX, str. 145–168.
 - **Supports:** Prvo naučno lociranje Vile sa peristilom; prvi precizni planovi stibadijuma; otkriće in situ mozaika sa geometrijskim motivima i glavom Meduze; definisanje rimskog karaktera lokaliteta.
 - **Limits:** Rad je metodološki limitiran tehnikama pre Drugog svetskog rata (odsustvo Harrisove matrice, selektivno uzorkovanje pokretnih nalaza, fokus isključivo na monumentalnu arhitekturu dok su slojevi tla zanemareni).
-- **Read scope:** Pun tekst pročitan u arhivskom izdanju.
+- **Read scope:** Sekundarni bibliografski zapis (sinteza literature iz faze P1); originalno izdanje iz 1936. nije otvoreno ni provereno po stranama u ovoj verziji.
 
 ---
 
@@ -38,7 +38,7 @@ Svaki izvor u registru Svemira nosi jasnu demarkaciju: bibliografski podatak, š
 - **Publikacija:** Gradina, Niš, 1976.
 - **Supports:** Širi topografski kontekst Naissusa i Medijane; položaj Medijane na saobraćajnoj magistrali *Via Diagonalis*; funkcija Medijane kao suburbanog administrativnog i ekonomskog centra.
 - **Limits:** Sintetički pregled za širu javnost; terenski podaci i stratigrafske skice nisu prikazani u punoj tehničkoj rezoluciji.
-- **Read scope:** Poglavlje o Medijani i vilama u okolini Naissusa pročitano u celosti.
+- **Read scope:** Sekundarni bibliografski zapis (sinteza literature iz faze P1); originalna knjiga nije otvorena ni proverena po stranama u ovoj verziji.
 
 ---
 
@@ -47,7 +47,7 @@ Svaki izvor u registru Svemira nosi jasnu demarkaciju: bibliografski podatak, š
 - **Publikacija:** Centre d'études épigraphiques et numismatiques, Beograd, 1979.
 - **Supports:** Korpus svih poznatih latinskih i grčkih natpisa sa teritorije Naissusa i Medijane; natpisi sa olovnih vodovodnih cevi (*fistulae*); vojničke posvete i carski edikti.
 - **Limits:** Isključivo epigrafski fokus; ne daje neposrednu stratigrafsku vezu sa arhitektonskim jedinicama zidova u kojima su natpisi nađeni kao spolije.
-- **Read scope:** Epigrafske jedinice vezane za Medijanu pročitane u celosti.
+- **Read scope:** Sekundarni bibliografski zapis (sinteza literature iz faze P1); originalni epigrafski korpus (IMS IV) nije otvoren ni proveren u ovoj verziji.
 
 ---
 
@@ -56,8 +56,8 @@ Svaki izvor u registru Svemira nosi jasnu demarkaciju: bibliografski podatak, š
 - **Publikacija:** Srpska akademija nauka i umetnosti, Arheološki institut Beograd, Narodni muzej Niš, Beograd–Niš, 1994; Galerija SANU knj. 73, str. 57–81, 1993.
 - **Supports:** Temeljna monografija sa detaljnim arhitektonskim i prostornim opisom skladišta/žitnice (horreum 91×27 m): unutrašnja trobrodna podela sa dva reda stubaca/pilona koji nose krovnu konstrukciju; zidani bazeni dubine do 1,40 m uz zapadni zid (*cella vinaria* za prijem i preradu vina i ulja); ukopane dolije (*dolia defossa*) u brodovima; širok južni ulaz sa pokrivenim tremom na stubovima i pristupnom rampom za zaprežna kola; opis termi i numizmatika.
 - **Limits:** Tumačenje pojedinih perifernih objekata delimično je revidirano kasnijim istraživanjima 2000–2015. godine (Milošević 2016).
-- **Read scope:** Pročitana poglavlja o horreumu, tremu, bazenima, termama i vilinskom sklopu u monografiji 1994 i katalogu 1993; potvrđene unutrašnje prostorne komponente.
-- **Verification:** Proverena monografija sa planom (2026-10-22). Unutrašnja trobrodna struktura horreuma, cella vinaria i južni trem uneti su u prostorni registar (`GEOMETRIJA.jsonl`).
+- **Read scope:** Bibliografski identitet razdvojen (monografija 1994 vs. katalog SANU 1993) i dimenzije horreuma ukrštene sa MED-12 i MED-14; originalni primerak/PDF monografije 1994. nije otvoren u ovoj verziji — tačne strane i planovi čekaju neposredan uvid.
+- **Verification:** Bibliografski identitet bez otvorenog originala (revizija 2026-12-17). Unutrašnje komponente horreuma ostaju u `GEOMETRIJA.jsonl` uz napomenu o potrebnom neposrednom uvidu u strane i planove monografije.
 
 ---
 
@@ -66,7 +66,7 @@ Svaki izvor u registru Svemira nosi jasnu demarkaciju: bibliografski podatak, š
 - **Publikacija:** Starinar, N.S. LVI, 2006, str. 277–309.
 - **Supports:** Detaljna arhitektonska i prostorna analiza zgrade sa oktogonom; rekonstrukcija hipokausta i svodova; stilska i tipološka poređenja sa sličnim carskim građevinama u Gamzigradu (Romuliana) i Solunu (Galerijeva palata).
 - **Limits:** Zgrada nije do kraja istražena u južnom traktu; pitanje tačne funkcije (audijencijalna dvorana vs. privatno svetilište) ostaje otvoreno.
-- **Read scope:** Pun tekst rada sa arhitektonskim prilozima i crtežima.
+- **Read scope:** Ranija tvrdnja o punom čitanju nema priložen dokaz; ovaj naslov nije potvrđen (vidi `MED-11`).
 
 ---
 
@@ -75,7 +75,7 @@ Svaki izvor u registru Svemira nosi jasnu demarkaciju: bibliografski podatak, š
 - **Publikacija:** Zbornik radova Narodnog muzeja Niš, br. 22, 2013, str. 45–68.
 - **Supports:** Detaljno razgraničenje četiri građevinske faze Vile sa peristilom; analiza tehnika zidanja (*opus mixtum*, *opus caementicium*); dokumentacija olovnog vodovoda i pritisnih rezervoara.
 - **Limits:** Rad ne obrađuje detaljno pokretne nalaze keramike, već je primarno fokusiran na građevinski sklop.
-- **Read scope:** Pun tekst pročitan.
+- **Read scope:** Sekundarni bibliografski zapis (sinteza literature iz faze P1); originalni članak iz Zbornika NM Niš br. 22 nije otvoren ni proveren po stranama u ovoj verziji.
 
 ---
 
@@ -84,7 +84,7 @@ Svaki izvor u registru Svemira nosi jasnu demarkaciju: bibliografski podatak, š
 - **Publikacija:** Posebna izdanja Arheološkog instituta u Beogradu i Narodnog muzeja u Nišu, Beograd-Niš, 2016 (240 str.).
 - **Supports:** **Kapitalna i najvažnija referentna monografija za Medijanu.** Sadrži sveobuhvatnu analizu svih arhitektonskih celina, geodetske snimke, detaljnu stratigrafsku matricu, katalog mozaika sa petrografskim sastavom tesera, i analizu skulpturalnog programa od belog mermera (Asklepije, Higija, Dionis).
 - **Limits:** Terenska istraživanja završena su 2015. godine; nova otkrića iz 2024. i 2026. (severna crkva, gotska nekropola) nisu obuhvaćena ovom monografijom.
-- **Read scope:** Detaljno pregledana poglavlja o arhitekturi, mozaicima, skulpturama i stratigrafiji; osnovna baza za naš HBIM model.
+- **Read scope:** Sekundarni bibliografski zapis (sinteza literature iz faze P1); originalna monografija nije otvorena u ovom repozitorijumu — za direktno proveren otvoreni PDF iz 2016. vidi `MED-14`.
 
 ---
 
@@ -93,7 +93,7 @@ Svaki izvor u registru Svemira nosi jasnu demarkaciju: bibliografski podatak, š
 - **Publikacija:** Narodni muzej Niš, 2004.
 - **Supports:** Pregled arheoloških zbirki Narodnog muzeja u Nišu; katalog metalnih i keramičkih nalaza sa Medijane; podaci o olovnim vodovodnim cevima i ostavama novca.
 - **Limits:** Vodički format; odsustvo detaljnog laboratorijskog opisa uzoraka.
-- **Read scope:** Pročitano poglavlje o Medijani.
+- **Read scope:** Sekundarni bibliografski zapis (sinteza literature iz faze P1); originalni vodič Narodnog muzeja Niš nije otvoren ni proveren u ovoj verziji.
 
 ---
 
@@ -102,7 +102,7 @@ Svaki izvor u registru Svemira nosi jasnu demarkaciju: bibliografski podatak, š
 - **Publikacija:** Arheološki institut Beograd, Zbornik u čast P. Petrovića, 2014, str. 189–210.
 - **Supports:** Ikonografska i petrološka analiza mermernih skulptura Asklepija, Higije i Dionisa; dokaz o postojanju carskog lararijuma u vili; uvoz mermera iz grčkih ili maloazijskih kamenoloma.
 - **Limits:** Rad ne razmatra arhitektonske aspekte vile, već se bavi istorijom umetnosti i religijom.
-- **Read scope:** Pročitan sažetak i kataloški deo.
+- **Read scope:** Sekundarni bibliografski zapis (sinteza literature iz faze P1); originalni rad iz Zbornika u čast P. Petrovića nije otvoren ni proveren u ovoj verziji.
 
 ---
 
@@ -111,7 +111,7 @@ Svaki izvor u registru Svemira nosi jasnu demarkaciju: bibliografski podatak, š
 - **Publikacija:** Izveštaji i javna saopštenja rukovodilaca iskopavanja, Južne vesti, Niš TV, avgust–septembar 2026.
 - **Supports:** Otkriće novih zidnih struktura severne crkve; istraživanje grobova sa germanskim prilozima (fibule, oružje); potvrda kontinuiteta lokaliteta u V veku pre konačnog pada pod Hunima.
 - **Limits:** Istraživanja su još u toku; konačni naučni izveštaj i monografija još nisu publikovani; podaci se vode na nivou preliminarnih terenskih izveštaja i vesti.
-- **Read scope:** Pregledani svi javno dostupni terenski izveštaji, video snimci i saopštenja rukovodilaca.
+- **Read scope:** Sekundarni pregled javnih novinskih vesti i saopštenja (bez pristupa terenskim izveštajima i bez pojedinačnih arhiviranih URL-ova u ovom repozitorijumu); čeka konačnu naučnu publikaciju.
 
 ---
 

@@ -6,28 +6,35 @@ authors:
   - family-names: Poturak
     given-names: Semir
     email: scumutator@gmail.com
+    orcid: "https://orcid.org/0009-0004-1537-2074"
     affiliation: "Union – Nikola Tesla University, Faculty of Construction Management, Belgrade"
-  - family-names: Končarević
-    given-names: Bojan
-    affiliation: "Union – Nikola Tesla University, Faculty of Construction Management, Belgrade"
-  - family-names: Popović
-    given-names: Bojan
-    affiliation: "Institute of Archaeology, Belgrade"
 abstract: >-
-  Konsolidacija 90 godina objavljenih istraživanja kasnoantičkog carskog
-  kompleksa Medijana kod Niša (Vasić 1936 — kampanje 2026) u proverljivu
-  bazu znanja: nivoi analize N0–N6, hipoteze M-H01–M-H10, registri
-  kontradikcija, istraživačka pitanja — osnova za digitalni blizanac po
-  London Charter (2009) i Seville Principles (2011).
+  Samostalna forenzička konsolidacija 90 godina objavljenih istraživanja
+  kasnoantičkog carskog kompleksa Medijana kod Niša (Vasić 1936 — kampanje
+  2026) u proverljivu bazu znanja i 3D radnu maketu: 10 strojnih registara
+  (120 zapisa), nivoi analize N0–N6, hipoteze M-H01–M-H10, registar
+  kontradikcija KR-01–KR-06, istraživačka pitanja M-Q01–M-Q14, hronologija
+  HR-01–HR-15 i anotirana bibliografija MED-01–MED-14, po London Charter
+  (2009) i Seville Principles (2011). / Independent forensic consolidation
+  of 90 years of published research on the late antique imperial villa
+  complex of Mediana near Niš (Naissus, Serbia; 1936–2026) into 10
+  machine-readable JSONL registries (120 records) and a paradata-backed
+  working 3D digital twin.
 keywords:
   - Mediana
   - Naissus
-  - Constantine
+  - Constantine the Great
   - late antiquity
+  - Roman villa
   - digital twin
   - HBIM
+  - paradata
   - London Charter
+  - Seville Principles
+  - CIDOC CRM
   - archaeology
+  - Serbia
+license: CC-BY-4.0
 doi: "10.5281/zenodo.23580526"
 identifiers:
   - type: doi
@@ -36,9 +43,7 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.23580527"
     description: "Verzija v0.1-p1"
-  - type: doi
-    value: "10.5281/zenodo.25335126"
-    description: "Verzija v0.1.1-p1"
 repository-code: "https://github.com/3esign/medijana"
-version: 0.1.1-p1
-date-released: 2026-12-17
+url: "https://3esign.github.io/medijana/"
+version: "0.2-p1"
+date-released: "2026-12-17"

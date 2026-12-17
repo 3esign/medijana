@@ -44,23 +44,19 @@ Za uspeh projekta ključno je precizno razumevanje nadležnosti i uloga postoje�
 
 ---
 
-## 2. Pilot saradnje
+## 2. Status i autorstvo faze P1
 
-Pilot projekta u okviru saradnje sa Arheološkim institutom predstavlja
-početni pregled objavljenih izvora, radne 3D makete i istraživačkih pitanja.
+Faza P1 predstavlja samostalni otvoreni pregled objavljene literature, šematsku
+radnu 3D maketu i strukturisani skup istraživačkih pitanja.
 
-**doc. dr Semir Poturak · doc. dr Bojan Končarević**
-
+**Autor:** **doc. dr Semir Poturak** ([ORCID 0009-0004-1537-2074](https://orcid.org/0009-0004-1537-2074))  
 Univerzitet „Union – Nikola Tesla“, Fakultet za graditeljski menadžment, Beograd
 
-**dr Bojan Popović**, naučni saradnik — Arheološki institut, Beograd
-
-Sledeća faza podrazumeva dogovor o objektu, dostupnim planovima, pravima
-korišćenja i stručnoj proveri. Parametarski HBIM i povezivanje geometrije sa
-bazom dokumentacije planirani su pravci razvoja. Sadašnji prikaz je šematski.
-
-Ovaj opis prati Semirovu instrukciju od 23.10.2026; ne predstavlja tekst ugovora
-niti potvrdu da je ustanova recenzirala postojeći model.
+Projekat u fazi P1 ne predstavlja formalnu saradnju niti sadrži neobjavljenu
+terensku građu ustanova. Eventualni prelazak u fazu P2 (parametarski HBIM,
+georeferencirani planovi, prava korišćenja i stručna provera) zavisi od
+izričitog dogovora sa nadležnim institucijama i izvornim istraživačima.
+Sadašnji prikaz je šematski.
 
 ---
 

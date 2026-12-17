@@ -6,11 +6,15 @@
 
 Pilot projekta u okviru saradnje sa Arheološkim institutom. Početna faza objedinjuje objavljene izvore, radnu 3D maketu i pitanja za zajedničku stručnu proveru.
 
-**doc. dr Bojan Končarević · doc. dr Poturak Semir**
+**Autori:**  
+**doc. dr Semir Poturak** · **doc. dr Bojan Končarević** — Univerzitet „Union – Nikola Tesla“, Fakultet za graditeljski menadžment, Beograd  
+**dr Bojan Popović**, naučni saradnik — Arheološki institut, Beograd
 
-Univerzitet Union – Nikola Tesla · Fakultet za graditeljski menadžment
+Project pilot within the collaboration with the Institute of Archaeology.
 
-Project pilot within the collaboration with the Institute of Archaeology. Authors: Assist. Prof. Dr Bojan Končarević · Assist. Prof. Dr Semir Poturak. Union – Nikola Tesla University · Faculty of Construction Management.
+**Authors:**  
+**Assist. Prof. Semir Poturak, PhD** · **Assist. Prof. Bojan Končarević, PhD** — Union – Nikola Tesla University, Faculty of Construction Management, Belgrade  
+**Bojan Popović, PhD**, Research Associate — Institute of Archaeology, Belgrade
 
 ---
 

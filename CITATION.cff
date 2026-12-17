@@ -3,13 +3,16 @@ message: "Ako koristite ovaj materijal, citirajte ga ovako / If you use this mat
 title: "Medijana (Naissus) — digitalni arheološki blizanac: forenzička konsolidacija znanja"
 type: dataset
 authors:
-  - family-names: Končarević
-    given-names: Bojan
-    affiliation: "Univerzitet Union – Nikola Tesla · Fakultet za graditeljski menadžment"
   - family-names: Poturak
     given-names: Semir
-    affiliation: "Univerzitet Union – Nikola Tesla · Fakultet za graditeljski menadžment"
     email: scumutator@gmail.com
+    affiliation: "Union – Nikola Tesla University, Faculty of Construction Management, Belgrade"
+  - family-names: Končarević
+    given-names: Bojan
+    affiliation: "Union – Nikola Tesla University, Faculty of Construction Management, Belgrade"
+  - family-names: Popović
+    given-names: Bojan
+    affiliation: "Institute of Archaeology, Belgrade"
 abstract: >-
   Konsolidacija 90 godina objavljenih istraživanja kasnoantičkog carskog
   kompleksa Medijana kod Niša (Vasić 1936 — kampanje 2026) u proverljivu

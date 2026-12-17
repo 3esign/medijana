@@ -49,9 +49,11 @@ Za uspeh projekta ključno je precizno razumevanje nadležnosti i uloga postoje�
 Pilot projekta u okviru saradnje sa Arheološkim institutom predstavlja
 početni pregled objavljenih izvora, radne 3D makete i istraživačkih pitanja.
 
-**doc. dr Bojan Končarević · doc. dr Poturak Semir**
+**doc. dr Semir Poturak · doc. dr Bojan Končarević**
 
-Univerzitet Union – Nikola Tesla · Fakultet za graditeljski menadžment
+Univerzitet „Union – Nikola Tesla“, Fakultet za graditeljski menadžment, Beograd
+
+**dr Bojan Popović**, naučni saradnik — Arheološki institut, Beograd
 
 Sledeća faza podrazumeva dogovor o objektu, dostupnim planovima, pravima
 korišćenja i stručnoj proveri. Parametarski HBIM i povezivanje geometrije sa

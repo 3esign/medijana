@@ -13,9 +13,9 @@ poreklo mera; ne potvrđuju tačnost geometrije. Tekst sajta kratko objašnjava
 sadržaj i sledeći korak, bez slogana i obrazlaganja sopstvene estetike.
 
 Pilot je početna faza projekta u okviru saradnje sa Arheološkim institutom.
-Potpis: doc. dr Bojan Končarević i doc. dr Poturak Semir, Univerzitet
-Union – Nikola Tesla, Fakultet za graditeljski menadžment (Semirova instrukcija,
-23.10.2026). Obim naredne faze i pristup dokumentaciji ostaju za zajednički dogovor.
+Potpis, ovim redom: doc. dr Semir Poturak i doc. dr Bojan Končarević, Univerzitet „Union – Nikola Tesla“, Fakultet za graditeljski menadžment, Beograd;
+zatim dr Bojan Popović, naučni saradnik, Arheološki institut, Beograd (Semirova
+instrukcija, 17.12.2026; isti potpis kao na Romulijani). Obim naredne faze i pristup dokumentaciji ostaju za zajednički dogovor.
 
 ## 2. Konvencija crteža — četiri znaka
 

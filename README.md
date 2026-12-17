@@ -104,7 +104,7 @@ i istraživačima.
 - **Istraživački sadržaj** (`docs/`, `data/*.jsonl`, `modeli/`, renderi): [CC BY 4.0](LICENSE-CONTENT).
 - Autorska prava izvornih istraživača i vlasništvo ustanova nad nalazima ovim licencama **nisu** zahvaćeni — granice su izgovorene u [LICENSE-CONTENT](LICENSE-CONTENT).
 - Citiranje: [`CITATION.cff`](CITATION.cff); Zenodo metapodaci: [`.zenodo.json`](.zenodo.json).
-- DOI: [10.5281/zenodo.23580526](https://doi.org/10.5281/zenodo.23580526) (concept — uvek poslednja verzija) · [10.5281/zenodo.23580527](https://doi.org/10.5281/zenodo.23580527) (v0.1-p1).
+- DOI: [10.5281/zenodo.23580526](https://doi.org/10.5281/zenodo.23580526) (concept — uvek poslednja verzija) · [10.5281/zenodo.23580527](https://doi.org/10.5281/zenodo.23580527) (v0.1-p1) · [10.5281/zenodo.25335126](https://doi.org/10.5281/zenodo.25335126) (v0.1.1-p1).
 
 ## Provera pre objave
 

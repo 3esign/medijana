@@ -81,6 +81,7 @@ Release `v0.1-p1` obrisan i ponovo napravljen da webhook uhvati `release.publish
 
 - **Concept DOI (uvek poslednja verzija): `10.5281/zenodo.23580526`**
 - Verzija v0.1-p1: `10.5281/zenodo.23580527` — https://zenodo.org/records/23580527
+- Verzija v0.1.1-p1 (17.12.2026, autori Poturak · Končarević · Popović): `10.5281/zenodo.25335126` — https://zenodo.org/records/25335126
 
 DOI unet u `CITATION.cff` (`doi:` + oba `identifiers`), `.zenodo.json` (`isVersionOf`), `README.md` (badge + red o citiranju),
 footer `index.html` i `index-en.html`. Oba validatora prolaze: registri `{10,115,14}`, suite `{8,122,47,nav ok,publish ok}`.
